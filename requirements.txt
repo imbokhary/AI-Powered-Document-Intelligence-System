@@ -1,0 +1,13 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20
+pypdf>=5.3,<7
+PyMuPDF>=1.25,<2
+pandas>=2.2,<4
+openpyxl>=3.1,<4
+xlrd>=2.0,<3
+pytesseract>=0.3.13,<1
+Pillow>=11,<13
+sentence-transformers>=5.1,<6
+pytest>=8.3,<10
+httpx>=0.28,<1

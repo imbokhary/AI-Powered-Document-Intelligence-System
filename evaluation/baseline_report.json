@@ -1,0 +1,118 @@
+{
+  "dataset": "E:\\Sun\\Project work\\Personal\\AI-Powered Document Intelligence System\\evaluation\\labeled_invoices.jsonl",
+  "dataset_size": 3,
+  "dataset_origin": "Synthetic, hand-labeled smoke fixtures; not representative business data.",
+  "measurement_scope": "Heuristic invoice extraction from labeled plain text; excludes file parsing, OCR, embedding, and network/model startup.",
+  "metrics": {
+    "field_exact_match_accuracy": 1.0,
+    "per_field_accuracy": {
+      "invoice_number": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "invoice_date": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "supplier_name": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "customer_name": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "subtotal": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "tax": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "total": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "currency": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "line_items": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      }
+    },
+    "processing_success_rate": 1.0,
+    "processing_failure_rate": 0.0,
+    "sufficient_data_rate": 0.6666666666666666,
+    "average_extraction_seconds": 0.001361866667139111,
+    "p95_extraction_seconds": 0.003513200001179939
+  },
+  "failures": [],
+  "documents": [
+    {
+      "id": "synthetic-001",
+      "success": true,
+      "has_sufficient_data": true,
+      "elapsed_seconds": 0.003513200001179939,
+      "correct_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier_name",
+        "customer_name",
+        "subtotal",
+        "tax",
+        "total",
+        "currency",
+        "line_items"
+      ],
+      "incorrect_fields": []
+    },
+    {
+      "id": "synthetic-002",
+      "success": true,
+      "has_sufficient_data": true,
+      "elapsed_seconds": 0.00017149999985122122,
+      "correct_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier_name",
+        "customer_name",
+        "subtotal",
+        "tax",
+        "total",
+        "currency",
+        "line_items"
+      ],
+      "incorrect_fields": []
+    },
+    {
+      "id": "synthetic-003",
+      "success": true,
+      "has_sufficient_data": false,
+      "elapsed_seconds": 0.0004009000003861729,
+      "correct_fields": [
+        "invoice_number",
+        "invoice_date",
+        "supplier_name",
+        "customer_name",
+        "subtotal",
+        "tax",
+        "total",
+        "currency",
+        "line_items"
+      ],
+      "incorrect_fields": []
+    }
+  ]
+}

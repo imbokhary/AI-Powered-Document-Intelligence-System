@@ -1,0 +1,25 @@
+{
+  "base_url": "http://127.0.0.1:8765",
+  "requests": 100,
+  "concurrency": 10,
+  "successful_requests": 100,
+  "failure_count": 0,
+  "failure_rate": 0.0,
+  "elapsed_seconds": 0.301866699999664,
+  "throughput_requests_per_second": 331.27204822562845,
+  "latency_ms": {
+    "p50": 7.224999997561099,
+    "p95": 226.45209999973304,
+    "max": 230.5225000018254
+  },
+  "status_counts": {
+    "200": 100
+  },
+  "endpoint_counts": {
+    "/api/documents": 50,
+    "/api/health": 50
+  },
+  "errors": [],
+  "scope": "Concurrent GET requests to /api/health and /api/documents only; does not measure worker, OCR, embeddings, or production-scale capacity.",
+  "configured_max_p95_ms": 2000.0
+}
